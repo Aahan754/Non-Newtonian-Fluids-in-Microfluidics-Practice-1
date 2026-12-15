@@ -1,0 +1,20 @@
+{
+  "model": "2-32-32-1 MLP with tanh; Adam; MSE; early stopping",
+  "best_epoch": 74,
+  "epochs_run": 174,
+  "validation_mse_normalized": 0.051346663385629654,
+  "test_metrics_normalized": {
+    "mae_normalized": 1.3863407373428345,
+    "rmse_normalized": 1.8255839347839355,
+    "r2_normalized": 0.3005947761565134
+  },
+  "test_metrics_physical_units": {
+    "mae_b_over_R": 0.15973320603370667,
+    "rmse_b_over_R": 0.21034252643585205,
+    "r2_b_over_R": 0.30059468098573483
+  },
+  "test_groups": [
+    "0.5"
+  ],
+  "warning": "Small published benchmark. Test set holds out power-law-index group(s) at epsilon=0.5; this is not independent validation of CFD or generalization to unseen geometry."
+}
