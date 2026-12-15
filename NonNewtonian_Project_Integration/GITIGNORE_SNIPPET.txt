@@ -1,5 +1,0 @@
-# Add these lines to the repository's existing .gitignore (do not replace it):
-*.mph
-*.zip
-__pycache__/
-*.py[cod]
